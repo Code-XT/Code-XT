@@ -2,6 +2,8 @@
 
 I build production services in Python, PostgreSQL and GCP, including RAG and LLM features. My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
 
+🌐 **Portfolio:** [rahuljha.vercel.app](https://rahuljha.vercel.app), an interactive system map of these projects with a case study for each.
+
 ### 🚀 Recent projects
 
 | Project | What it is | Built with |
@@ -10,7 +12,7 @@ I build production services in Python, PostgreSQL and GCP, including RAG and LLM
 | [**wasm-convert**](https://github.com/Code-XT/wasm-convert) · [live](https://wasm-convert.vercel.app) | Converts images, audio, video, documents, PDFs and data files entirely in the browser, offline after the first visit. Three conversion engines written in Rust and compiled to WebAssembly, loaded only when a file needs them. | Rust, WebAssembly, TypeScript, Web Workers |
 | [**Kestrel Vault**](https://github.com/Code-XT/Kestrel-Vault) | Offline, account-free wallet app for cards, IDs and tickets. Every record is encrypted with AES-256-GCM under a key kept in the phone's keystore; encrypted backups to Google Drive or a file. | React Native (Expo), TypeScript, SQLite |
 | [**JuriSight**](https://github.com/Code-XT/jurisight) · [live](https://juri-sight.vercel.app) | RAG legal assistant: retrieves relevant provisions and precedents from a vector index and streams answers matched to the user's level of legal knowledge. | Next.js, Gemini, Pinecone |
-| [**VN/Nexus**](https://github.com/Code-XT/a-vndb_client) · [live](https://vnexus.vercel.app) | Unofficial VNDB client: search visual novels and releases, view details, and sync your VNDB list. | React, TypeScript, PWA |
+| [**VN/Nexus**](https://github.com/Code-XT/a-vndb_client) · [live](https://vn-nexus.vercel.app) | Unofficial VNDB client: search visual novels and releases, view details, and sync your VNDB list. | React, TypeScript, PWA |
 
 Earlier: [MediInsight](https://github.com/Code-XT/MediInsight_Client) (RAG over medical reports), [ChatterBox](https://github.com/Code-XT/ChatterBox_Server) (Socket.IO chat scaled with Redis pub/sub and Kafka), [devDoodle](https://github.com/Code-XT/devDoodle) (code editor for 80+ languages), [MotionCrash](https://github.com/Code-XT/MotionCrash) (driving game steered with your hands through the webcam).
 
@@ -112,7 +114,7 @@ Earlier: [MediInsight](https://github.com/Code-XT/MediInsight_Client) (RAG over 
   <a href="mailto:rahuljhabokaro123@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/rahul-jha-83b4102b1/" target="_blank">
+  <a href="https://www.linkedin.com/in/codex-v5/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
   </a>
   <a href="https://wa.me/7991177179" target="_blank">
