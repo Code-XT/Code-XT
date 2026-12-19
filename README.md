@@ -1,4 +1,18 @@
-<h2 align="left">Hi 👋! My name is Rahul and I'm a Full-Stack Developer, from India</h2>
+<h2 align="left">Hi 👋! My name is Rahul and I'm a software engineer from India, working on backend systems and applied AI</h2>
+
+I build production services in Python, PostgreSQL and GCP, including RAG and LLM features. My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
+
+### 🚀 Recent projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**MigrationGuard**](https://github.com/Code-XT/migration-guard) | Catches PostgreSQL migrations that would lock production tables before they merge: reports the lock each statement takes, replays the migration against a shadow database under load, and rewrites it into zero-downtime steps. Runs as a CLI, CI step or GitHub PR check. | Go, PostgreSQL, libpg_query, Docker |
+| [**wasm-convert**](https://github.com/Code-XT/wasm-convert) · [live](https://wasm-convert.vercel.app) | Converts images, audio, video, documents, PDFs and data files entirely in the browser, offline after the first visit. Three conversion engines written in Rust and compiled to WebAssembly, loaded only when a file needs them. | Rust, WebAssembly, TypeScript, Web Workers |
+| [**Kestrel Vault**](https://github.com/Code-XT/Kestrel-Vault) | Offline, account-free wallet app for cards, IDs and tickets. Every record is encrypted with AES-256-GCM under a key kept in the phone's keystore; encrypted backups to Google Drive or a file. | React Native (Expo), TypeScript, SQLite |
+| [**JuriSight**](https://github.com/Code-XT/jurisight) · [live](https://juri-sight.vercel.app) | RAG legal assistant: retrieves relevant provisions and precedents from a vector index and streams answers matched to the user's level of legal knowledge. | Next.js, Gemini, Pinecone |
+| [**VN/Nexus**](https://github.com/Code-XT/a-vndb_client) · [live](https://vnexus.vercel.app) | Unofficial VNDB client: search visual novels and releases, view details, and sync your VNDB list. | React, TypeScript, PWA |
+
+Earlier: [MediInsight](https://github.com/Code-XT/MediInsight_Client) (RAG over medical reports), [ChatterBox](https://github.com/Code-XT/ChatterBox_Server) (Socket.IO chat scaled with Redis pub/sub and Kafka), [devDoodle](https://github.com/Code-XT/devDoodle) (code editor for 80+ languages), [MotionCrash](https://github.com/Code-XT/MotionCrash) (driving game steered with your hands through the webcam).
 
 ###
 
@@ -40,9 +54,21 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="30" alt="go logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="30" alt="rust logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wasm/wasm-original.svg" height="30" alt="webassembly logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="google cloud logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="30" alt="amazonwebservices logo"  />
   <img width="12" />
