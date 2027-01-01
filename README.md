@@ -1,6 +1,6 @@
 <h2 align="left">Hi 👋! My name is Rahul and I'm a software engineer from India, working on backend systems, AI and customer integrations</h2>
 
-At Odoo, I built core parts of the product's AI module: its RAG pipeline and the engine that lets the AI perform operations. I also build and ship integrations and custom modules for 35+ clients and partners, from first requirements call to go-live, mostly in Python and PostgreSQL.
+I built core parts of an AI module shipped in an enterprise ERP product: its RAG pipeline and the engine that lets the AI perform operations. I also build and ship integrations and custom modules for 35+ clients and partners, from first requirements call to go-live, mostly in Python and PostgreSQL.
 
 My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
 
@@ -15,7 +15,7 @@ My recent side projects range from PostgreSQL tooling to WebAssembly and offline
 | [**wasm-convert**](https://github.com/Code-XT/wasm-convert) · [live](https://wasm-convert.vercel.app) | Converts images, audio, video, documents, PDFs and data files entirely in the browser, offline after the first visit. Three conversion engines written in Rust and compiled to WebAssembly, loaded only when a file needs them. | Rust, WebAssembly, TypeScript, Web Workers |
 | [**Kestrel Vault**](https://github.com/Code-XT/Kestrel-Vault) | Offline, account-free wallet app for cards, IDs and tickets. Every record is encrypted with AES-256-GCM under a key kept in the phone's keystore; encrypted backups to Google Drive or a file. | React Native (Expo), TypeScript, SQLite |
 | [**JuriSight**](https://github.com/Code-XT/jurisight) · [live](https://juri-sight.vercel.app) | RAG legal assistant: retrieves relevant provisions and precedents from a vector index and streams answers matched to the user's level of legal knowledge. | Next.js, Gemini, Pinecone |
-| [**VN/Nexus**](https://github.com/Code-XT/a-vndb_client) · [live](https://vn-nexus.vercel.app) | Unofficial VNDB client: search visual novels and releases, view details, and sync your VNDB list. | React, TypeScript, PWA |
+| [**Route Select**](https://github.com/Code-XT/route-select) · [live](https://route-select.vercel.app) | Visual-novel-styled web app for browsing VNDB and managing your list: guided discovery games, a route flowchart, and list edits that only send what changed. | React, TypeScript, Vite, TanStack Query |
 
 Earlier: [MediInsight](https://github.com/Code-XT/MediInsight_Client) (RAG over medical reports), [ChatterBox](https://github.com/Code-XT/ChatterBox_Server) (Socket.IO chat scaled with Redis pub/sub and Kafka), [devDoodle](https://github.com/Code-XT/devDoodle) (code editor for 80+ languages), [MotionCrash](https://github.com/Code-XT/MotionCrash) (driving game steered with your hands through the webcam).
 
