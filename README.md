@@ -1,6 +1,6 @@
 <h2 align="left">Hi 👋! My name is Rahul and I'm a software engineer from India, working on backend systems, AI and customer integrations</h2>
 
-I built core parts of an AI module shipped in an enterprise ERP product: its RAG pipeline and the engine that lets the AI perform operations. I also build and ship integrations and custom modules for 35+ clients and partners, from first requirements call to go-live, mostly in Python and PostgreSQL.
+At work, I built core parts of our product's AI module: its RAG pipeline and the engine that lets the AI perform operations. I also build and ship integrations and custom modules for 35+ clients and partners, from first requirements call to go-live, mostly in Python and PostgreSQL.
 
 My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
 
