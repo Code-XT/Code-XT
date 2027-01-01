@@ -1,6 +1,8 @@
-<h2 align="left">Hi 👋! My name is Rahul and I'm a software engineer from India, working on backend systems and applied AI</h2>
+<h2 align="left">Hi 👋! My name is Rahul and I'm a software engineer from India, working on backend systems, AI and customer integrations</h2>
 
-I build production services in Python, PostgreSQL and GCP, including RAG and LLM features. My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
+At Odoo, I built core parts of the product's AI module: its RAG pipeline and the engine that lets the AI perform operations. I also build and ship integrations and custom modules for 35+ clients and partners, from first requirements call to go-live, mostly in Python and PostgreSQL.
+
+My recent side projects range from PostgreSQL tooling to WebAssembly and offline-first apps.
 
 🌐 **Portfolio:** [rahuljha.vercel.app](https://rahuljha.vercel.app), an interactive system map of these projects with a case study for each.
 
